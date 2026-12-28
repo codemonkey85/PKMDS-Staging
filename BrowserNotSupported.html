@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0"
+          name="viewport"/>
+    <title>PKMDS: Pokémon Save Editor for Web — Browser Not Supported</title>
+    <link href="_content/Pkmds.Rcl/icon-512.png"
+          rel="apple-touch-icon"
+          sizes="512x512"/>
+    <link href="_content/Pkmds.Rcl/icon-192.png"
+          rel="apple-touch-icon"
+          sizes="192x192"/>
+    <link href="_content/Pkmds.Rcl/icon-512.png"
+          rel="icon"
+          type="image/png"/>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 2rem 1.25rem;
+            line-height: 1.6;
+            color: #1f2937;
+        }
+        h1 { margin-top: 0; }
+        ul { padding-left: 1.5rem; }
+        code {
+            background: #f3f4f6;
+            padding: 0.1em 0.35em;
+            border-radius: 3px;
+            font-size: 0.95em;
+        }
+        a { color: #1E40AF; }
+        @media (prefers-color-scheme: dark) {
+            body { background: #111827; color: #e5e7eb; }
+            code { background: #1f2937; }
+            a { color: #60A5FA; }
+        }
+    </style>
+</head>
+
+<body>
+<h1>PKMDS: Pokémon Save Editor for Web</h1>
+
+<h2 id="support-title">Your browser cannot run this version of PKMDS</h2>
+<p id="support-detail">
+    PKMDS needs browser features that are unavailable or disabled in this browser.
+</p>
+
+<div id="browser-guidance">
+    <p>
+        Update to the latest stable Chrome, Edge, Firefox, or Safari. The current
+        runtime requires WebAssembly exception handling, introduced in Chrome 137,
+        Firefox 131, and Safari 18.4. These are feature requirements, not a guarantee
+        that every PKMDS feature has been tested on those exact versions.
+    </p>
+    <p>
+        On iPhone or iPad, update iOS or iPadOS to 18.4 or later. If your device
+        cannot install that update, use a supported device. Installing a different
+        browser that uses the same system browser engine will not add the missing feature.
+    </p>
+    <p>
+        See the <a href="https://github.com/codemonkey85/PKMDS-Blazor/blob/main/docs/BROWSER_SUPPORT.md"
+                   target="_blank" rel="noopener">browser support policy</a> for requirements and validation limits.
+    </p>
+</div>
+
+<p>
+    Your local save backups and Pokémon Bank have not been removed. They belong
+    to this browser profile and do not automatically appear in another browser,
+    private window, or device. Keep this profile if you need to recover them.
+</p>
+
+<hr style="margin: 2rem 0; border: none; border-top: 1px solid #d1d5db;"/>
+
+<h2 style="font-size: 1.1rem;">Loading on a supported browser but still not working?</h2>
+
+<p>
+    A stale service worker cache can prevent the app from starting after an update.
+    Try these steps — they leave your save backups and Bank storage untouched:
+</p>
+
+<ol>
+    <li><strong>Hard refresh</strong> — <kbd>Ctrl+Shift+R</kbd> (Windows/Linux/ChromeOS) or <kbd>⌘⇧R</kbd> (Mac). Usually enough.</li>
+    <li>
+        <strong>Unregister the service worker</strong> — open DevTools (<kbd>F12</kbd>),
+        go to <strong>Application → Service Workers</strong>, and click <strong>Unregister</strong>
+        next to the PKMDS entry. Reload the page.
+        <br/>
+        <em>Do not use "Clear site data" — that also wipes your local backups and Bank.</em>
+    </li>
+    <li><strong>Incognito / private window</strong> — try a fresh session to check whether the problem is specific to your regular profile. Existing backups and Bank will not appear there.</li>
+</ol>
+
+<p>
+    If none of those help, please
+    <a href="https://github.com/codemonkey85/PKMDS-Blazor/issues" target="_blank" rel="noopener">open an issue</a>
+    and describe what you see (stuck spinner, error bar, or this page).
+</p>
+<script>
+    (function () {
+        var reason = new URLSearchParams(new URL(window.location.href).hash.slice(1)).get('reason');
+        var messages = {
+            webassembly: 'WebAssembly is unavailable or blocked in this browser.',
+            exceptions: 'This browser lacks the WebAssembly exception handling required by PKMDS.',
+            simd: 'This build of PKMDS requires WebAssembly SIMD, which is unavailable in this browser.',
+            configuration: 'The browser compatibility check could not load. Try the reload steps below.'
+        };
+        if (Object.prototype.hasOwnProperty.call(messages, reason)) {
+            document.getElementById('support-detail').textContent = messages[reason];
+        }
+        if (reason === 'configuration') {
+            document.getElementById('support-title').textContent = 'PKMDS could not check your browser';
+            document.getElementById('browser-guidance').hidden = true;
+        }
+    })();
+</script>
+</body>
+
+</html>

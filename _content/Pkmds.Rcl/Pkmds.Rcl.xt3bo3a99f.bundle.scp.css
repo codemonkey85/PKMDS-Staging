@@ -1,0 +1,144 @@
+/* _content/Pkmds.Rcl/Components/Layout/MainLayout.razor.rz.scp.css */
+#blazor-error-ui[b-hbx2molpah] {
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+#blazor-error-ui .dismiss[b-hbx2molpah] {
+    cursor: pointer;
+    position: absolute;
+    right: 0.75rem;
+    top: 0.5rem;
+}
+/* _content/Pkmds.Rcl/Components/MainTabPages/BadgesComponent.razor.rz.scp.css */
+.badge-grid[b-km038bzilw] {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    padding: 8px;
+    justify-items: center;
+}
+
+@media (min-width: 600px) {
+    .badge-grid[b-km038bzilw] {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 960px) {
+    .badge-grid[b-km038bzilw] {
+        grid-template-columns: repeat(8, 1fr);
+    }
+}
+
+.badge-item[b-km038bzilw] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    padding: 4px 0;
+    width: 100%;
+}
+/* _content/Pkmds.Rcl/Components/MainTabPages/Trainer/TrainerInfoSav5B2W2Section.razor.rz.scp.css */
+.key-system[b-huxfhgsycr] {
+    grid-column: 1 / -1;
+    min-width: 0;
+}
+
+.key-system-controls[b-huxfhgsycr] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.key-system-description[b-huxfhgsycr] {
+    max-width: 75ch;
+}
+
+.key-system-keys[b-huxfhgsycr] {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.key-system-keys th[b-huxfhgsycr] {
+    font-weight: 500;
+    text-align: left;
+}
+
+.key-system-keys th[b-huxfhgsycr],
+.key-system-keys td[b-huxfhgsycr] {
+    padding: 0.25rem 0.375rem;
+    border-bottom: 1px solid var(--mud-palette-divider);
+}
+
+.key-system-keys th:first-child[b-huxfhgsycr] {
+    padding-left: 0;
+}
+
+.key-system-keys thead th[b-huxfhgsycr] {
+    font-size: 0.875rem;
+    color: var(--mud-palette-text-secondary);
+}
+
+.key-system-difficulty[b-huxfhgsycr] {
+    flex: 1 1 12rem;
+    max-width: 16rem;
+    padding-top: 0.5rem;
+}
+/* _content/Pkmds.Rcl/Components/WelcomeEmptyState.razor.rz.scp.css */
+.welcome-empty-state[b-d3qnolemjv] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 48px 32px;
+    text-align: center;
+    min-height: 60vh;
+}
+
+.welcome-empty-state__mark[b-d3qnolemjv] {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    background-color: var(--mud-palette-surface);
+    border: 1px solid var(--mud-palette-lines-default);
+    display: grid;
+    place-items: center;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+[b-d3qnolemjv] .welcome-empty-state__heading {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+[b-d3qnolemjv] .welcome-empty-state__subtitle {
+    max-width: 420px;
+    margin-top: 6px;
+}
+
+.welcome-empty-state__text[b-d3qnolemjv] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+[b-d3qnolemjv] .welcome-empty-state__hint {
+    width: 100%;
+    max-width: 480px;
+}
+
+[b-d3qnolemjv] .welcome-empty-state__dropzone {
+    width: 100%;
+    max-width: 480px;
+}
