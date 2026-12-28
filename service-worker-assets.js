@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "0cZ2nktw",
+  "version": "y8WPZekh",
   "assets": [
     {
       "hash": "sha256-7/mzMSXkHAtckmrLVzHPvfEa+Ciqmra+6osbNb2ktZM=",
@@ -13446,16 +13446,16 @@ self.assetsManifest = {
       "url": "_framework/PKHeX.Core.x4l9exv05d.wasm"
     },
     {
-      "hash": "sha256-O0n89lbAqXOqa5zgdQDdNiUXVMrEkK3SCK0W56upVGc=",
-      "url": "_framework/Pkmds.Core.1l1b6x3vky.wasm"
+      "hash": "sha256-IKgxvXLOFYibPJ+3fv2Iw2aN3k2YM4wTT2zyiFDkROU=",
+      "url": "_framework/Pkmds.Core.wkv08g7gdb.wasm"
     },
     {
-      "hash": "sha256-ev/W7E7nvsNH/6PV2/bGnj02AI2n2aZuFLo3ih8hLKE=",
-      "url": "_framework/Pkmds.Rcl.qcv3yb916j.wasm"
+      "hash": "sha256-E7ZVx7uBF5+Fpmw2xeftTUJbpx/spfNgMWn3WsU2vrs=",
+      "url": "_framework/Pkmds.Rcl.p1nd4gxvlg.wasm"
     },
     {
-      "hash": "sha256-v0e1LgodFShERA2l4iocADK9fRnD7ZgfvsJlI90s4iE=",
-      "url": "_framework/Pkmds.Web.f894shwzrg.wasm"
+      "hash": "sha256-El2ImkZ84X6XMSz0RAd6ESWKo/qOXxwoRflLdBVwFPY=",
+      "url": "_framework/Pkmds.Web.qxril4sf2a.wasm"
     },
     {
       "hash": "sha256-T3T6jo5N/63XqxgNrVBn2YMm5og7MZY9WedFjXV0fZI=",
@@ -13614,6 +13614,10 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js.map"
     },
     {
+      "hash": "sha256-ThTyiGJz0ujtXF2i9ZFAn3FeZw+sKCYZU7IIc7YO5MU=",
+      "url": "_framework/dotnet.mfoc970rft.js"
+    },
+    {
       "hash": "sha256-wgbLfpovcSRxKxIxP/3oGWG2V92L12zRjqyFb8WmYbA=",
       "url": "_framework/dotnet.native.eta4jdbo79.js"
     },
@@ -13624,10 +13628,6 @@ self.assetsManifest = {
     {
       "hash": "sha256-9gh2lBvX2GO80YcJjiqlkvTqf7geSLspIBdC3d43do0=",
       "url": "_framework/dotnet.runtime.er77secmon.js"
-    },
-    {
-      "hash": "sha256-6SpvHy2drvIXnuUN9mg+vbVwjdUeNq+x0QEvNSHJquU=",
-      "url": "_framework/dotnet.t7dg8rrqiv.js"
     },
     {
       "hash": "sha256-eZuX0pntrUwNrAmFCMwpxJjFA3/Myi/rW2x9mEZ+Mbg=",
@@ -13650,11 +13650,11 @@ self.assetsManifest = {
       "url": "browserconfig.xml"
     },
     {
-      "hash": "sha256-UVBYEQsGaFOb/UjP8CwmqonEqFQdIaaKK6tf0ubexSs=",
+      "hash": "sha256-NgMO9xMD+hXn+HuU4S46R6MOF2zT5ViNyDofpf/Am4c=",
       "url": "index.html"
     },
     {
-      "hash": "sha256-uF9ggXCwL5fudtSPiegNl+cP99/gbQx+J+Elw+GjirA=",
+      "hash": "sha256-DFmOkiEFmiJqlfy5JU8HQqPKVae434VGvEgjs55BPTg=",
       "url": "js/app.js"
     },
     {
