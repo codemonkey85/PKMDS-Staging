@@ -1,4 +1,4 @@
-/* Manifest version: M8p1fqov */
+/* Manifest version: yfxzg6R9 */
 // Caution! Be sure you understand the caveats before publishing an application with
 // offline support. See https://aka.ms/blazor-offline-considerations
 
@@ -57,7 +57,7 @@ const maxSpriteCacheBytes = 128 * 1024 * 1024;
 let spriteCacheMaintenance = Promise.resolve();
 let spriteCacheIndex = null;
 const pendingSpriteRequests = new Map();
-const CACHE_VERSION = '53039214184-1'
+const CACHE_VERSION = '53039214184-2'
 const cacheName = `${cacheNamePrefix}${self.assetsManifest.version}${CACHE_VERSION}`;
 const obsoleteSpriteCache = 'pokeapi-sprites-v1';
 
