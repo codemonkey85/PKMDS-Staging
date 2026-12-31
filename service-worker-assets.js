@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "2vsK7n3C",
+  "version": "M8p1fqov",
   "assets": [
     {
       "hash": "sha256-7/mzMSXkHAtckmrLVzHPvfEa+Ciqmra+6osbNb2ktZM=",
@@ -70,7 +70,7 @@ self.assetsManifest = {
       "url": "_content/Pkmds.Rcl/apple-touch-icon.png"
     },
     {
-      "hash": "sha256-LtIATWwgM43tpU3ujz2rGVVaSEcP1+3Y93a+QaSezVY=",
+      "hash": "sha256-XJ8A3EkRv03VacrVyNVV54w6TBzEwE419ywRd58HNeU=",
       "url": "_content/Pkmds.Rcl/css/app.css"
     },
     {
@@ -13446,16 +13446,16 @@ self.assetsManifest = {
       "url": "_framework/PKHeX.Core.x4l9exv05d.wasm"
     },
     {
-      "hash": "sha256-oRrCQJTImISQrl/H7wXBSpc0IbBGFBHZTl03igIWTTs=",
-      "url": "_framework/Pkmds.Core.7avotdiqpc.wasm"
+      "hash": "sha256-53Phzv0SsjuVjIhNDgleRY3v8uajJrFf76h37RkVmr0=",
+      "url": "_framework/Pkmds.Core.1ei8toq1k6.wasm"
     },
     {
-      "hash": "sha256-KYcRN+awoWQ48ruNMwIPNpiQu0QbJPF1TC/KkIB6tWA=",
-      "url": "_framework/Pkmds.Rcl.hydy4yoti4.wasm"
+      "hash": "sha256-N6jAtgGoSWbuhh0OCGrR+agvuxa+CmVxfbJqLuX8OA4=",
+      "url": "_framework/Pkmds.Rcl.128ol1sek2.wasm"
     },
     {
-      "hash": "sha256-26vUpUdqmRB5A1ERheJXucccEU43xobT4h4fpqWyWV4=",
-      "url": "_framework/Pkmds.Web.7xj4y712sa.wasm"
+      "hash": "sha256-FzOdtLS/SICTbBYVhViwlIm8JP4ddmqHzzv0AwcTo2E=",
+      "url": "_framework/Pkmds.Web.9sf487m7h6.wasm"
     },
     {
       "hash": "sha256-T3T6jo5N/63XqxgNrVBn2YMm5og7MZY9WedFjXV0fZI=",
@@ -13614,8 +13614,8 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js.map"
     },
     {
-      "hash": "sha256-zxyHfJDKDbSaQbCRvAPTBHwMA84+MTon5r5jCC3kDNs=",
-      "url": "_framework/dotnet.5vtkrlym95.js"
+      "hash": "sha256-WRzDf2Enui6vlc1RS8FrOvEAAtIKd+M9mP14lEb7nPA=",
+      "url": "_framework/dotnet.3h4s23ju0n.js"
     },
     {
       "hash": "sha256-wgbLfpovcSRxKxIxP/3oGWG2V92L12zRjqyFb8WmYbA=",
@@ -13650,7 +13650,7 @@ self.assetsManifest = {
       "url": "browserconfig.xml"
     },
     {
-      "hash": "sha256-g4wbslJfuSif/Y3mTTiV02Oau4fI5QTeXKnkLK3YlZs=",
+      "hash": "sha256-qc36HOXFfPeiVBGa1fFGY2k8n/YBOEwIhqQyvAyYvnM=",
       "url": "index.html"
     },
     {
